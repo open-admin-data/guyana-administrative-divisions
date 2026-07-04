@@ -1,0 +1,33 @@
+{
+  "id": "GY05",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Mahaica Berbice",
+    "en": "Mahaica Berbice",
+    "slug": "mahaica-berbice-gy05"
+  },
+  "code": {
+    "id": "GY05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.28",
+    "lon": "-57.846"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/mahaica-berbice-gy05/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

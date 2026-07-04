@@ -1,0 +1,45 @@
+{
+  "id": "GY0702",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VII-2 Mazaruni/L.B.E.Rive",
+    "en": "VII-2 Mazaruni/L.B.E.Rive",
+    "slug": "vii-2-mazaruni-l-b-e-rive-gy0702"
+  },
+  "code": {
+    "id": "GY0702",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY07",
+    "level": 1,
+    "name": {
+      "local": "Cuyuni-Mazaruni",
+      "en": "Cuyuni-Mazaruni",
+      "slug": "cuyuni-mazaruni-gy07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY07",
+      "level": 1,
+      "name": {
+        "local": "Cuyuni-Mazaruni",
+        "en": "Cuyuni-Mazaruni",
+        "slug": "cuyuni-mazaruni-gy07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.997",
+    "lon": "-59.642"
+  },
+  "metadata": {},
+  "source": {}
+}

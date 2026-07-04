@@ -1,0 +1,33 @@
+{
+  "id": "GY09",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Upper Takutu-Upper Essequibo",
+    "en": "Upper Takutu-Upper Essequibo",
+    "slug": "upper-takutu-upper-essequibo-gy09"
+  },
+  "code": {
+    "id": "GY09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.894",
+    "lon": "-59.452"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/upper-takutu-upper-essequibo-gy09/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

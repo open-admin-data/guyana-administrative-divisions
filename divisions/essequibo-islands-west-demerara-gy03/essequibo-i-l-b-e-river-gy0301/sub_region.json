@@ -1,0 +1,45 @@
+{
+  "id": "GY0301",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "Essequibo I./L.B.E.River",
+    "en": "Essequibo I./L.B.E.River",
+    "slug": "essequibo-i-l-b-e-river-gy0301"
+  },
+  "code": {
+    "id": "GY0301",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY03",
+    "level": 1,
+    "name": {
+      "local": "Essequibo Islands-West Demerara",
+      "en": "Essequibo Islands-West Demerara",
+      "slug": "essequibo-islands-west-demerara-gy03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.841",
+    "lon": "-58.512"
+  },
+  "metadata": {},
+  "source": {}
+}

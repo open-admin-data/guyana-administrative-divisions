@@ -1,0 +1,45 @@
+{
+  "id": "GY0202",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "II-2 Somerset And Berks",
+    "en": "II-2 Somerset And Berks",
+    "slug": "ii-2-somerset-and-berks-gy0202"
+  },
+  "code": {
+    "id": "GY0202",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY02",
+    "level": 1,
+    "name": {
+      "local": "Pomeroon-Supenaam",
+      "en": "Pomeroon-Supenaam",
+      "slug": "pomeroon-supenaam-gy02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY02",
+      "level": 1,
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.048",
+    "lon": "-58.712"
+  },
+  "metadata": {},
+  "source": {}
+}

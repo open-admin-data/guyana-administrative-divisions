@@ -1,0 +1,45 @@
+{
+  "id": "GY0606",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-6 Upper Canje/Corentyn",
+    "en": "VI-6 Upper Canje/Corentyn",
+    "slug": "vi-6-upper-canje-corentyn-gy0606"
+  },
+  "code": {
+    "id": "GY0606",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.09",
+    "lon": "-57.537"
+  },
+  "metadata": {},
+  "source": {}
+}

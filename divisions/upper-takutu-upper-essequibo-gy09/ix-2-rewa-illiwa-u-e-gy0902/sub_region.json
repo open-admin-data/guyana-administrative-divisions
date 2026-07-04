@@ -1,0 +1,45 @@
+{
+  "id": "GY0902",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "IX-2 Rewa(Illiwa)/U.E",
+    "en": "IX-2 Rewa(Illiwa)/U.E",
+    "slug": "ix-2-rewa-illiwa-u-e-gy0902"
+  },
+  "code": {
+    "id": "GY0902",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY09",
+    "level": 1,
+    "name": {
+      "local": "Upper Takutu-Upper Essequibo",
+      "en": "Upper Takutu-Upper Essequibo",
+      "slug": "upper-takutu-upper-essequibo-gy09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY09",
+      "level": 1,
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.779",
+    "lon": "-58.756"
+  },
+  "metadata": {},
+  "source": {}
+}

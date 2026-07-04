@@ -1,0 +1,45 @@
+{
+  "id": "GY0605",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-5 Left Bank Upper Canj",
+    "en": "VI-5 Left Bank Upper Canj",
+    "slug": "vi-5-left-bank-upper-canj-gy0605"
+  },
+  "code": {
+    "id": "GY0605",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.45",
+    "lon": "-57.563"
+  },
+  "metadata": {},
+  "source": {}
+}

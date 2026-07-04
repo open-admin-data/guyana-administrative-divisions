@@ -1,0 +1,45 @@
+{
+  "id": "GY0901",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "IX-1 Rupununi West",
+    "en": "IX-1 Rupununi West",
+    "slug": "ix-1-rupununi-west-gy0901"
+  },
+  "code": {
+    "id": "GY0901",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY09",
+    "level": 1,
+    "name": {
+      "local": "Upper Takutu-Upper Essequibo",
+      "en": "Upper Takutu-Upper Essequibo",
+      "slug": "upper-takutu-upper-essequibo-gy09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY09",
+      "level": 1,
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.244",
+    "lon": "-59.334"
+  },
+  "metadata": {},
+  "source": {}
+}

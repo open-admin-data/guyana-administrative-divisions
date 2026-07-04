@@ -1,0 +1,33 @@
+{
+  "id": "GY10",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Upper Demerara-Berbice",
+    "en": "Upper Demerara-Berbice",
+    "slug": "upper-demerara-berbice-gy10"
+  },
+  "code": {
+    "id": "GY10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.534",
+    "lon": "-58.459"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/upper-demerara-berbice-gy10/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

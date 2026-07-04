@@ -1,0 +1,19 @@
+# Demerara-Mahaica — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY04
+> Coordinates: 6.462, -58.088
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### IV-1 Moblissa/La Reconnai
+
+Code: GY0401, Coordinates: 6.469, -58.19
+
+
+### IV-2 Buxton/Mahaica
+
+Code: GY0402, Coordinates: 6.489, -58.069
+
+

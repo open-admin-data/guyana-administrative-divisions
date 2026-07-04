@@ -1,0 +1,33 @@
+{
+  "id": "GY07",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Cuyuni-Mazaruni",
+    "en": "Cuyuni-Mazaruni",
+    "slug": "cuyuni-mazaruni-gy07"
+  },
+  "code": {
+    "id": "GY07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.308",
+    "lon": "-60.372"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/cuyuni-mazaruni-gy07/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

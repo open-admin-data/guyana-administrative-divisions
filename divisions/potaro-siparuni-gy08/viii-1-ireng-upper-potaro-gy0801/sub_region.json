@@ -1,0 +1,45 @@
+{
+  "id": "GY0801",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VIII-1 Ireng/Upper Potaro",
+    "en": "VIII-1 Ireng/Upper Potaro",
+    "slug": "viii-1-ireng-upper-potaro-gy0801"
+  },
+  "code": {
+    "id": "GY0801",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY08",
+    "level": 1,
+    "name": {
+      "local": "Potaro-Siparuni",
+      "en": "Potaro-Siparuni",
+      "slug": "potaro-siparuni-gy08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY08",
+      "level": 1,
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.964",
+    "lon": "-59.675"
+  },
+  "metadata": {},
+  "source": {}
+}

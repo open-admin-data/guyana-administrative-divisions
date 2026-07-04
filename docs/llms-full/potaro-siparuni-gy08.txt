@@ -1,0 +1,19 @@
+# Potaro-Siparuni — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY08
+> Coordinates: 4.749, -59.575
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### VIII-1 Ireng/Upper Potaro
+
+Code: GY0801, Coordinates: 4.964, -59.675
+
+
+### VIII-2 Lower Potaro/Ladsm
+
+Code: GY0802, Coordinates: 4.855, -59.036
+
+

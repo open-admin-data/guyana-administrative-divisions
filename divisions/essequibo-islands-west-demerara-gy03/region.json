@@ -1,0 +1,33 @@
+{
+  "id": "GY03",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Essequibo Islands-West Demerara",
+    "en": "Essequibo Islands-West Demerara",
+    "slug": "essequibo-islands-west-demerara-gy03"
+  },
+  "code": {
+    "id": "GY03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.597",
+    "lon": "-58.464"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/essequibo-islands-west-demerara-gy03/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

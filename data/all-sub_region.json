@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "GY0302",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-1 Essequibo Islands",
+      "en": "III-1 Essequibo Islands",
+      "slug": "iii-1-essequibo-islands-gy0302"
+    },
+    "code": {
+      "id": "GY0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "-58.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY1001",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "X-1 Right Bank Essequibo",
+      "en": "X-1 Right Bank Essequibo",
+      "slug": "x-1-right-bank-essequibo-gy1001"
+    },
+    "code": {
+      "id": "GY1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY10",
+      "level": 1,
+      "name": {
+        "local": "Upper Demerara-Berbice",
+        "en": "Upper Demerara-Berbice",
+        "slug": "upper-demerara-berbice-gy10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY10",
+        "level": 1,
+        "name": {
+          "local": "Upper Demerara-Berbice",
+          "en": "Upper Demerara-Berbice",
+          "slug": "upper-demerara-berbice-gy10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.55",
+      "lon": "-58.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0802",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VIII-2 Lower Potaro/Ladsm",
+      "en": "VIII-2 Lower Potaro/Ladsm",
+      "slug": "viii-2-lower-potaro-ladsm-gy0802"
+    },
+    "code": {
+      "id": "GY0802",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY08",
+      "level": 1,
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY08",
+        "level": 1,
+        "name": {
+          "local": "Potaro-Siparuni",
+          "en": "Potaro-Siparuni",
+          "slug": "potaro-siparuni-gy08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.855",
+      "lon": "-59.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0202",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "II-2 Somerset And Berks",
+      "en": "II-2 Somerset And Berks",
+      "slug": "ii-2-somerset-and-berks-gy0202"
+    },
+    "code": {
+      "id": "GY0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY02",
+      "level": 1,
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY02",
+        "level": 1,
+        "name": {
+          "local": "Pomeroon-Supenaam",
+          "en": "Pomeroon-Supenaam",
+          "slug": "pomeroon-supenaam-gy02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.048",
+      "lon": "-58.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0102",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "I-2  Waini",
+      "en": "I-2  Waini",
+      "slug": "i-2-waini-gy0102"
+    },
+    "code": {
+      "id": "GY0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY01",
+      "level": 1,
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY01",
+        "level": 1,
+        "name": {
+          "local": "Barima-Waini",
+          "en": "Barima-Waini",
+          "slug": "barima-waini-gy01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.546",
+      "lon": "-59.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0201",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "II-1 Moruka/Pomeroon",
+      "en": "II-1 Moruka/Pomeroon",
+      "slug": "ii-1-moruka-pomeroon-gy0201"
+    },
+    "code": {
+      "id": "GY0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY02",
+      "level": 1,
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY02",
+        "level": 1,
+        "name": {
+          "local": "Pomeroon-Supenaam",
+          "en": "Pomeroon-Supenaam",
+          "slug": "pomeroon-supenaam-gy02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.277",
+      "lon": "-58.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0304",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-3 Lower West Demerara",
+      "en": "III-3 Lower West Demerara",
+      "slug": "iii-3-lower-west-demerara-gy0304"
+    },
+    "code": {
+      "id": "GY0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.49",
+      "lon": "-58.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0606",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-6 Upper Canje/Corentyn",
+      "en": "VI-6 Upper Canje/Corentyn",
+      "slug": "vi-6-upper-canje-corentyn-gy0606"
+    },
+    "code": {
+      "id": "GY0606",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.09",
+      "lon": "-57.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY1002",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "X-2 Torani/Bulletwood",
+      "en": "X-2 Torani/Bulletwood",
+      "slug": "x-2-torani-bulletwood-gy1002"
+    },
+    "code": {
+      "id": "GY1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY10",
+      "level": 1,
+      "name": {
+        "local": "Upper Demerara-Berbice",
+        "en": "Upper Demerara-Berbice",
+        "slug": "upper-demerara-berbice-gy10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY10",
+        "level": 1,
+        "name": {
+          "local": "Upper Demerara-Berbice",
+          "en": "Upper Demerara-Berbice",
+          "slug": "upper-demerara-berbice-gy10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.438",
+      "lon": "-58.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0401",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "IV-1 Moblissa/La Reconnai",
+      "en": "IV-1 Moblissa/La Reconnai",
+      "slug": "iv-1-moblissa-la-reconnai-gy0401"
+    },
+    "code": {
+      "id": "GY0401",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY04",
+      "level": 1,
+      "name": {
+        "local": "Demerara-Mahaica",
+        "en": "Demerara-Mahaica",
+        "slug": "demerara-mahaica-gy04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY04",
+        "level": 1,
+        "name": {
+          "local": "Demerara-Mahaica",
+          "en": "Demerara-Mahaica",
+          "slug": "demerara-mahaica-gy04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.469",
+      "lon": "-58.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0501",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "V-1  Mahaica/Mahaicony",
+      "en": "V-1  Mahaica/Mahaicony",
+      "slug": "v-1-mahaica-mahaicony-gy0501"
+    },
+    "code": {
+      "id": "GY0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY05",
+      "level": 1,
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY05",
+        "level": 1,
+        "name": {
+          "local": "Mahaica Berbice",
+          "en": "Mahaica Berbice",
+          "slug": "mahaica-berbice-gy05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.209",
+      "lon": "-57.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0402",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "IV-2 Buxton/Mahaica",
+      "en": "IV-2 Buxton/Mahaica",
+      "slug": "iv-2-buxton-mahaica-gy0402"
+    },
+    "code": {
+      "id": "GY0402",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY04",
+      "level": 1,
+      "name": {
+        "local": "Demerara-Mahaica",
+        "en": "Demerara-Mahaica",
+        "slug": "demerara-mahaica-gy04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY04",
+        "level": 1,
+        "name": {
+          "local": "Demerara-Mahaica",
+          "en": "Demerara-Mahaica",
+          "slug": "demerara-mahaica-gy04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.489",
+      "lon": "-58.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0604",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-4 Lower Corentyne Rive",
+      "en": "VI-4 Lower Corentyne Rive",
+      "slug": "vi-4-lower-corentyne-rive-gy0604"
+    },
+    "code": {
+      "id": "GY0604",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.79",
+      "lon": "-57.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0605",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-5 Left Bank Upper Canj",
+      "en": "VI-5 Left Bank Upper Canj",
+      "slug": "vi-5-left-bank-upper-canj-gy0605"
+    },
+    "code": {
+      "id": "GY0605",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.45",
+      "lon": "-57.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0601",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-1 East Berbice/W.Canje",
+      "en": "VI-1 East Berbice/W.Canje",
+      "slug": "vi-1-east-berbice-w-canje-gy0601"
+    },
+    "code": {
+      "id": "GY0601",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.046",
+      "lon": "-57.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0502",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "V-2 Mahaicony/Berbice",
+      "en": "V-2 Mahaicony/Berbice",
+      "slug": "v-2-mahaicony-berbice-gy0502"
+    },
+    "code": {
+      "id": "GY0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY05",
+      "level": 1,
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY05",
+        "level": 1,
+        "name": {
+          "local": "Mahaica Berbice",
+          "en": "Mahaica Berbice",
+          "slug": "mahaica-berbice-gy05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.226",
+      "lon": "-57.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0603",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-3 Black Bush Polder",
+      "en": "VI-3 Black Bush Polder",
+      "slug": "vi-3-black-bush-polder-gy0603"
+    },
+    "code": {
+      "id": "GY0603",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.042",
+      "lon": "-57.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0602",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-2  East Canje/E.C.Berb",
+      "en": "VI-2  East Canje/E.C.Berb",
+      "slug": "vi-2-east-canje-e-c-berb-gy0602"
+    },
+    "code": {
+      "id": "GY0602",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.198",
+      "lon": "-57.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0301",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "Essequibo I./L.B.E.River",
+      "en": "Essequibo I./L.B.E.River",
+      "slug": "essequibo-i-l-b-e-river-gy0301"
+    },
+    "code": {
+      "id": "GY0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.841",
+      "lon": "-58.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0303",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-2 Bonasika/Boerasirie",
+      "en": "III-2 Bonasika/Boerasirie",
+      "slug": "iii-2-bonasika-boerasirie-gy0303"
+    },
+    "code": {
+      "id": "GY0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.643",
+      "lon": "-58.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0607",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VI-7 Upper Corentyne",
+      "en": "VI-7 Upper Corentyne",
+      "slug": "vi-7-upper-corentyne-gy0607"
+    },
+    "code": {
+      "id": "GY0607",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY06",
+        "level": 1,
+        "name": {
+          "local": "East Berbice-Corentyne",
+          "en": "East Berbice-Corentyne",
+          "slug": "east-berbice-corentyne-gy06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.973",
+      "lon": "-57.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0902",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "IX-2 Rewa(Illiwa)/U.E",
+      "en": "IX-2 Rewa(Illiwa)/U.E",
+      "slug": "ix-2-rewa-illiwa-u-e-gy0902"
+    },
+    "code": {
+      "id": "GY0902",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY09",
+      "level": 1,
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY09",
+        "level": 1,
+        "name": {
+          "local": "Upper Takutu-Upper Essequibo",
+          "en": "Upper Takutu-Upper Essequibo",
+          "slug": "upper-takutu-upper-essequibo-gy09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.779",
+      "lon": "-58.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0901",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "IX-1 Rupununi West",
+      "en": "IX-1 Rupununi West",
+      "slug": "ix-1-rupununi-west-gy0901"
+    },
+    "code": {
+      "id": "GY0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY09",
+      "level": 1,
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY09",
+        "level": 1,
+        "name": {
+          "local": "Upper Takutu-Upper Essequibo",
+          "en": "Upper Takutu-Upper Essequibo",
+          "slug": "upper-takutu-upper-essequibo-gy09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.244",
+      "lon": "-59.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0801",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VIII-1 Ireng/Upper Potaro",
+      "en": "VIII-1 Ireng/Upper Potaro",
+      "slug": "viii-1-ireng-upper-potaro-gy0801"
+    },
+    "code": {
+      "id": "GY0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY08",
+      "level": 1,
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY08",
+        "level": 1,
+        "name": {
+          "local": "Potaro-Siparuni",
+          "en": "Potaro-Siparuni",
+          "slug": "potaro-siparuni-gy08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.964",
+      "lon": "-59.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0702",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VII-2 Mazaruni/L.B.E.Rive",
+      "en": "VII-2 Mazaruni/L.B.E.Rive",
+      "slug": "vii-2-mazaruni-l-b-e-rive-gy0702"
+    },
+    "code": {
+      "id": "GY0702",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY07",
+      "level": 1,
+      "name": {
+        "local": "Cuyuni-Mazaruni",
+        "en": "Cuyuni-Mazaruni",
+        "slug": "cuyuni-mazaruni-gy07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY07",
+        "level": 1,
+        "name": {
+          "local": "Cuyuni-Mazaruni",
+          "en": "Cuyuni-Mazaruni",
+          "slug": "cuyuni-mazaruni-gy07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.997",
+      "lon": "-59.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0701",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "VII-1  Cuyuni",
+      "en": "VII-1  Cuyuni",
+      "slug": "vii-1-cuyuni-gy0701"
+    },
+    "code": {
+      "id": "GY0701",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY07",
+      "level": 1,
+      "name": {
+        "local": "Cuyuni-Mazaruni",
+        "en": "Cuyuni-Mazaruni",
+        "slug": "cuyuni-mazaruni-gy07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY07",
+        "level": 1,
+        "name": {
+          "local": "Cuyuni-Mazaruni",
+          "en": "Cuyuni-Mazaruni",
+          "slug": "cuyuni-mazaruni-gy07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.646",
+      "lon": "-60.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0101",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "I-1  Barima",
+      "en": "I-1  Barima",
+      "slug": "i-1-barima-gy0101"
+    },
+    "code": {
+      "id": "GY0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY01",
+      "level": 1,
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY01",
+        "level": 1,
+        "name": {
+          "local": "Barima-Waini",
+          "en": "Barima-Waini",
+          "slug": "barima-waini-gy01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.755",
+      "lon": "-60.09"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,19 @@
+# Upper Demerara-Berbice — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY10
+> Coordinates: 5.534, -58.459
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### X-1 Right Bank Essequibo
+
+Code: GY1001, Coordinates: 5.55, -58.451
+
+
+### X-2 Torani/Bulletwood
+
+Code: GY1002, Coordinates: 5.438, -58.035
+
+

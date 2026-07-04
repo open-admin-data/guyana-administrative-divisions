@@ -1,0 +1,45 @@
+{
+  "id": "GY1002",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "X-2 Torani/Bulletwood",
+    "en": "X-2 Torani/Bulletwood",
+    "slug": "x-2-torani-bulletwood-gy1002"
+  },
+  "code": {
+    "id": "GY1002",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY10",
+    "level": 1,
+    "name": {
+      "local": "Upper Demerara-Berbice",
+      "en": "Upper Demerara-Berbice",
+      "slug": "upper-demerara-berbice-gy10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY10",
+      "level": 1,
+      "name": {
+        "local": "Upper Demerara-Berbice",
+        "en": "Upper Demerara-Berbice",
+        "slug": "upper-demerara-berbice-gy10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.438",
+    "lon": "-58.035"
+  },
+  "metadata": {},
+  "source": {}
+}

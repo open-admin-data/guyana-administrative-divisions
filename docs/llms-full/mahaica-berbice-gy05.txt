@@ -1,0 +1,19 @@
+# Mahaica Berbice — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY05
+> Coordinates: 6.28, -57.846
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### V-1  Mahaica/Mahaicony
+
+Code: GY0501, Coordinates: 6.209, -57.888
+
+
+### V-2 Mahaicony/Berbice
+
+Code: GY0502, Coordinates: 6.226, -57.677
+
+

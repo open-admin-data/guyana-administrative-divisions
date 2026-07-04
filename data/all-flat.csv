@@ -1,0 +1,12 @@
+# Data from Open Admin Data (https://openadmindata.org/gy/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/guyana-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.region,children_count.sub_region,zip_codes,geo.lat,geo.lon,source_url
+GY01,1,Region,Region,Barima-Waini,Barima-Waini,barima-waini-gy01,GY01,,,,,,2,,7.665,-60.178,https://openadmindata.org/gy/regions/barima-waini-gy01/
+GY02,1,Region,Region,Pomeroon-Supenaam,Pomeroon-Supenaam,pomeroon-supenaam-gy02,GY02,,,,,,2,,7.308,-58.756,https://openadmindata.org/gy/regions/pomeroon-supenaam-gy02/
+GY03,1,Region,Region,Essequibo Islands-West Demerara,Essequibo Islands-West Demerara,essequibo-islands-west-demerara-gy03,GY03,,,,,,4,,6.597,-58.464,https://openadmindata.org/gy/regions/essequibo-islands-west-demerara-gy03/
+GY04,1,Region,Region,Demerara-Mahaica,Demerara-Mahaica,demerara-mahaica-gy04,GY04,,,,,,2,,6.462,-58.088,https://openadmindata.org/gy/regions/demerara-mahaica-gy04/
+GY05,1,Region,Region,Mahaica Berbice,Mahaica Berbice,mahaica-berbice-gy05,GY05,,,,,,2,,6.28,-57.846,https://openadmindata.org/gy/regions/mahaica-berbice-gy05/
+GY06,1,Region,Region,East Berbice-Corentyne,East Berbice-Corentyne,east-berbice-corentyne-gy06,GY06,,,,,,7,,3.47,-57.532,https://openadmindata.org/gy/regions/east-berbice-corentyne-gy06/
+GY07,1,Region,Region,Cuyuni-Mazaruni,Cuyuni-Mazaruni,cuyuni-mazaruni-gy07,GY07,,,,,,2,,6.308,-60.372,https://openadmindata.org/gy/regions/cuyuni-mazaruni-gy07/
+GY08,1,Region,Region,Potaro-Siparuni,Potaro-Siparuni,potaro-siparuni-gy08,GY08,,,,,,2,,4.749,-59.575,https://openadmindata.org/gy/regions/potaro-siparuni-gy08/
+GY09,1,Region,Region,Upper Takutu-Upper Essequibo,Upper Takutu-Upper Essequibo,upper-takutu-upper-essequibo-gy09,GY09,,,,,,2,,2.894,-59.452,https://openadmindata.org/gy/regions/upper-takutu-upper-essequibo-gy09/
+GY10,1,Region,Region,Upper Demerara-Berbice,Upper Demerara-Berbice,upper-demerara-berbice-gy10,GY10,,,,,,2,,5.534,-58.459,https://openadmindata.org/gy/regions/upper-demerara-berbice-gy10/

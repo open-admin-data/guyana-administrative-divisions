@@ -1,0 +1,45 @@
+{
+  "id": "GY0602",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-2  East Canje/E.C.Berb",
+    "en": "VI-2  East Canje/E.C.Berb",
+    "slug": "vi-2-east-canje-e-c-berb-gy0602"
+  },
+  "code": {
+    "id": "GY0602",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.198",
+    "lon": "-57.386"
+  },
+  "metadata": {},
+  "source": {}
+}

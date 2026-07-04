@@ -1,0 +1,182 @@
+[
+  {
+    "id": "GY0301",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "Essequibo I./L.B.E.River",
+      "en": "Essequibo I./L.B.E.River",
+      "slug": "essequibo-i-l-b-e-river-gy0301"
+    },
+    "code": {
+      "id": "GY0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.841",
+      "lon": "-58.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0302",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-1 Essequibo Islands",
+      "en": "III-1 Essequibo Islands",
+      "slug": "iii-1-essequibo-islands-gy0302"
+    },
+    "code": {
+      "id": "GY0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.722",
+      "lon": "-58.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0303",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-2 Bonasika/Boerasirie",
+      "en": "III-2 Bonasika/Boerasirie",
+      "slug": "iii-2-bonasika-boerasirie-gy0303"
+    },
+    "code": {
+      "id": "GY0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.643",
+      "lon": "-58.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0304",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "III-3 Lower West Demerara",
+      "en": "III-3 Lower West Demerara",
+      "slug": "iii-3-lower-west-demerara-gy0304"
+    },
+    "code": {
+      "id": "GY0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY03",
+        "level": 1,
+        "name": {
+          "local": "Essequibo Islands-West Demerara",
+          "en": "Essequibo Islands-West Demerara",
+          "slug": "essequibo-islands-west-demerara-gy03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.49",
+      "lon": "-58.313"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

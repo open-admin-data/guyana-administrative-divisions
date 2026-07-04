@@ -1,0 +1,45 @@
+{
+  "id": "GY0802",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VIII-2 Lower Potaro/Ladsm",
+    "en": "VIII-2 Lower Potaro/Ladsm",
+    "slug": "viii-2-lower-potaro-ladsm-gy0802"
+  },
+  "code": {
+    "id": "GY0802",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY08",
+    "level": 1,
+    "name": {
+      "local": "Potaro-Siparuni",
+      "en": "Potaro-Siparuni",
+      "slug": "potaro-siparuni-gy08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY08",
+      "level": 1,
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.855",
+    "lon": "-59.036"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,70 @@
+# Guyana Administrative Divisions
+
+> Open dataset of Guyana's administrative hierarchy:
+> 10 regions, 27 sub-regions.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total regions: 10
+- Total sub-regions: 27
+- Coordinates: included (all levels)
+- Last updated: 2026-07-04
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All regions (JSON)](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/data/all-region.json)
+- [All sub-regions (JSON)](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/data/all-sub_region.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/data/schema.json)
+
+## Browse by Region
+
+- [Essequibo Islands-West Demerara](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/essequibo-islands-west-demerara-gy03/) — 4 sub-regions
+- [Upper Demerara-Berbice](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/upper-demerara-berbice-gy10/) — 2 sub-regions
+- [Potaro-Siparuni](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/potaro-siparuni-gy08/) — 2 sub-regions
+- [Pomeroon-Supenaam](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/pomeroon-supenaam-gy02/) — 2 sub-regions
+- [Barima-Waini](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/barima-waini-gy01/) — 2 sub-regions
+- [East Berbice-Corentyne](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/east-berbice-corentyne-gy06/) — 7 sub-regions
+- [Demerara-Mahaica](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/demerara-mahaica-gy04/) — 2 sub-regions
+- [Mahaica Berbice](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/mahaica-berbice-gy05/) — 2 sub-regions
+- [Upper Takutu-Upper Essequibo](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/upper-takutu-upper-essequibo-gy09/) — 2 sub-regions
+- [Cuyuni-Mazaruni](https://github.com/open-admin-data/guyana-administrative-divisions/tree/main/divisions/cuyuni-mazaruni-gy07/) — 2 sub-regions
+
+## Per-Region Full Data
+
+- [Essequibo Islands-West Demerara](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/essequibo-islands-west-demerara-gy03.txt)
+- [Upper Demerara-Berbice](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/upper-demerara-berbice-gy10.txt)
+- [Potaro-Siparuni](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/potaro-siparuni-gy08.txt)
+- [Pomeroon-Supenaam](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/pomeroon-supenaam-gy02.txt)
+- [Barima-Waini](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/barima-waini-gy01.txt)
+- [East Berbice-Corentyne](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/east-berbice-corentyne-gy06.txt)
+- [Demerara-Mahaica](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/demerara-mahaica-gy04.txt)
+- [Mahaica Berbice](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/mahaica-berbice-gy05.txt)
+- [Upper Takutu-Upper Essequibo](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/upper-takutu-upper-essequibo-gy09.txt)
+- [Cuyuni-Mazaruni](https://raw.githubusercontent.com/open-admin-data/guyana-administrative-divisions/main/docs/llms-full/cuyuni-mazaruni-gy07.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (region), 2 (sub-region)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Guyana Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/guyana-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

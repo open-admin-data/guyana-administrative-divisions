@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GY0501",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "V-1  Mahaica/Mahaicony",
+      "en": "V-1  Mahaica/Mahaicony",
+      "slug": "v-1-mahaica-mahaicony-gy0501"
+    },
+    "code": {
+      "id": "GY0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY05",
+      "level": 1,
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY05",
+        "level": 1,
+        "name": {
+          "local": "Mahaica Berbice",
+          "en": "Mahaica Berbice",
+          "slug": "mahaica-berbice-gy05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.209",
+      "lon": "-57.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0502",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "V-2 Mahaicony/Berbice",
+      "en": "V-2 Mahaicony/Berbice",
+      "slug": "v-2-mahaicony-berbice-gy0502"
+    },
+    "code": {
+      "id": "GY0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY05",
+      "level": 1,
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY05",
+        "level": 1,
+        "name": {
+          "local": "Mahaica Berbice",
+          "en": "Mahaica Berbice",
+          "slug": "mahaica-berbice-gy05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.226",
+      "lon": "-57.677"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

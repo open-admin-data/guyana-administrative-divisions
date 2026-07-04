@@ -1,0 +1,19 @@
+# Barima-Waini — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY01
+> Coordinates: 7.665, -60.178
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### I-1  Barima
+
+Code: GY0101, Coordinates: 7.755, -60.09
+
+
+### I-2  Waini
+
+Code: GY0102, Coordinates: 7.546, -59.598
+
+

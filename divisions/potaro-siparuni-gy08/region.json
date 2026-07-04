@@ -1,0 +1,33 @@
+{
+  "id": "GY08",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Potaro-Siparuni",
+    "en": "Potaro-Siparuni",
+    "slug": "potaro-siparuni-gy08"
+  },
+  "code": {
+    "id": "GY08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.749",
+    "lon": "-59.575"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/potaro-siparuni-gy08/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GY0604",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-4 Lower Corentyne Rive",
+    "en": "VI-4 Lower Corentyne Rive",
+    "slug": "vi-4-lower-corentyne-rive-gy0604"
+  },
+  "code": {
+    "id": "GY0604",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.79",
+    "lon": "-57.328"
+  },
+  "metadata": {},
+  "source": {}
+}

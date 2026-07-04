@@ -1,0 +1,469 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/gy/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/guyana-administrative-divisions",
+  "data": [
+    {
+      "id": "GY03",
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      },
+      "code": {
+        "id": "GY03",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0302",
+          "name": {
+            "local": "III-1 Essequibo Islands",
+            "en": "III-1 Essequibo Islands",
+            "slug": "iii-1-essequibo-islands-gy0302"
+          },
+          "code": {
+            "id": "GY0302",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0304",
+          "name": {
+            "local": "III-3 Lower West Demerara",
+            "en": "III-3 Lower West Demerara",
+            "slug": "iii-3-lower-west-demerara-gy0304"
+          },
+          "code": {
+            "id": "GY0304",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0301",
+          "name": {
+            "local": "Essequibo I./L.B.E.River",
+            "en": "Essequibo I./L.B.E.River",
+            "slug": "essequibo-i-l-b-e-river-gy0301"
+          },
+          "code": {
+            "id": "GY0301",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0303",
+          "name": {
+            "local": "III-2 Bonasika/Boerasirie",
+            "en": "III-2 Bonasika/Boerasirie",
+            "slug": "iii-2-bonasika-boerasirie-gy0303"
+          },
+          "code": {
+            "id": "GY0303",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY10",
+      "name": {
+        "local": "Upper Demerara-Berbice",
+        "en": "Upper Demerara-Berbice",
+        "slug": "upper-demerara-berbice-gy10"
+      },
+      "code": {
+        "id": "GY10",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY1001",
+          "name": {
+            "local": "X-1 Right Bank Essequibo",
+            "en": "X-1 Right Bank Essequibo",
+            "slug": "x-1-right-bank-essequibo-gy1001"
+          },
+          "code": {
+            "id": "GY1001",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY1002",
+          "name": {
+            "local": "X-2 Torani/Bulletwood",
+            "en": "X-2 Torani/Bulletwood",
+            "slug": "x-2-torani-bulletwood-gy1002"
+          },
+          "code": {
+            "id": "GY1002",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY08",
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      },
+      "code": {
+        "id": "GY08",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0802",
+          "name": {
+            "local": "VIII-2 Lower Potaro/Ladsm",
+            "en": "VIII-2 Lower Potaro/Ladsm",
+            "slug": "viii-2-lower-potaro-ladsm-gy0802"
+          },
+          "code": {
+            "id": "GY0802",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0801",
+          "name": {
+            "local": "VIII-1 Ireng/Upper Potaro",
+            "en": "VIII-1 Ireng/Upper Potaro",
+            "slug": "viii-1-ireng-upper-potaro-gy0801"
+          },
+          "code": {
+            "id": "GY0801",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY02",
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      },
+      "code": {
+        "id": "GY02",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0202",
+          "name": {
+            "local": "II-2 Somerset And Berks",
+            "en": "II-2 Somerset And Berks",
+            "slug": "ii-2-somerset-and-berks-gy0202"
+          },
+          "code": {
+            "id": "GY0202",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0201",
+          "name": {
+            "local": "II-1 Moruka/Pomeroon",
+            "en": "II-1 Moruka/Pomeroon",
+            "slug": "ii-1-moruka-pomeroon-gy0201"
+          },
+          "code": {
+            "id": "GY0201",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY01",
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      },
+      "code": {
+        "id": "GY01",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0102",
+          "name": {
+            "local": "I-2  Waini",
+            "en": "I-2  Waini",
+            "slug": "i-2-waini-gy0102"
+          },
+          "code": {
+            "id": "GY0102",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0101",
+          "name": {
+            "local": "I-1  Barima",
+            "en": "I-1  Barima",
+            "slug": "i-1-barima-gy0101"
+          },
+          "code": {
+            "id": "GY0101",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY06",
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      },
+      "code": {
+        "id": "GY06",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0606",
+          "name": {
+            "local": "VI-6 Upper Canje/Corentyn",
+            "en": "VI-6 Upper Canje/Corentyn",
+            "slug": "vi-6-upper-canje-corentyn-gy0606"
+          },
+          "code": {
+            "id": "GY0606",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0604",
+          "name": {
+            "local": "VI-4 Lower Corentyne Rive",
+            "en": "VI-4 Lower Corentyne Rive",
+            "slug": "vi-4-lower-corentyne-rive-gy0604"
+          },
+          "code": {
+            "id": "GY0604",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0605",
+          "name": {
+            "local": "VI-5 Left Bank Upper Canj",
+            "en": "VI-5 Left Bank Upper Canj",
+            "slug": "vi-5-left-bank-upper-canj-gy0605"
+          },
+          "code": {
+            "id": "GY0605",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0601",
+          "name": {
+            "local": "VI-1 East Berbice/W.Canje",
+            "en": "VI-1 East Berbice/W.Canje",
+            "slug": "vi-1-east-berbice-w-canje-gy0601"
+          },
+          "code": {
+            "id": "GY0601",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0603",
+          "name": {
+            "local": "VI-3 Black Bush Polder",
+            "en": "VI-3 Black Bush Polder",
+            "slug": "vi-3-black-bush-polder-gy0603"
+          },
+          "code": {
+            "id": "GY0603",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0602",
+          "name": {
+            "local": "VI-2  East Canje/E.C.Berb",
+            "en": "VI-2  East Canje/E.C.Berb",
+            "slug": "vi-2-east-canje-e-c-berb-gy0602"
+          },
+          "code": {
+            "id": "GY0602",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0607",
+          "name": {
+            "local": "VI-7 Upper Corentyne",
+            "en": "VI-7 Upper Corentyne",
+            "slug": "vi-7-upper-corentyne-gy0607"
+          },
+          "code": {
+            "id": "GY0607",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY04",
+      "name": {
+        "local": "Demerara-Mahaica",
+        "en": "Demerara-Mahaica",
+        "slug": "demerara-mahaica-gy04"
+      },
+      "code": {
+        "id": "GY04",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0401",
+          "name": {
+            "local": "IV-1 Moblissa/La Reconnai",
+            "en": "IV-1 Moblissa/La Reconnai",
+            "slug": "iv-1-moblissa-la-reconnai-gy0401"
+          },
+          "code": {
+            "id": "GY0401",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0402",
+          "name": {
+            "local": "IV-2 Buxton/Mahaica",
+            "en": "IV-2 Buxton/Mahaica",
+            "slug": "iv-2-buxton-mahaica-gy0402"
+          },
+          "code": {
+            "id": "GY0402",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY05",
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      },
+      "code": {
+        "id": "GY05",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0501",
+          "name": {
+            "local": "V-1  Mahaica/Mahaicony",
+            "en": "V-1  Mahaica/Mahaicony",
+            "slug": "v-1-mahaica-mahaicony-gy0501"
+          },
+          "code": {
+            "id": "GY0501",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0502",
+          "name": {
+            "local": "V-2 Mahaicony/Berbice",
+            "en": "V-2 Mahaicony/Berbice",
+            "slug": "v-2-mahaicony-berbice-gy0502"
+          },
+          "code": {
+            "id": "GY0502",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY09",
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      },
+      "code": {
+        "id": "GY09",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0902",
+          "name": {
+            "local": "IX-2 Rewa(Illiwa)/U.E",
+            "en": "IX-2 Rewa(Illiwa)/U.E",
+            "slug": "ix-2-rewa-illiwa-u-e-gy0902"
+          },
+          "code": {
+            "id": "GY0902",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0901",
+          "name": {
+            "local": "IX-1 Rupununi West",
+            "en": "IX-1 Rupununi West",
+            "slug": "ix-1-rupununi-west-gy0901"
+          },
+          "code": {
+            "id": "GY0901",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GY07",
+      "name": {
+        "local": "Cuyuni-Mazaruni",
+        "en": "Cuyuni-Mazaruni",
+        "slug": "cuyuni-mazaruni-gy07"
+      },
+      "code": {
+        "id": "GY07",
+        "iso": null
+      },
+      "sub_region": [
+        {
+          "id": "GY0702",
+          "name": {
+            "local": "VII-2 Mazaruni/L.B.E.Rive",
+            "en": "VII-2 Mazaruni/L.B.E.Rive",
+            "slug": "vii-2-mazaruni-l-b-e-rive-gy0702"
+          },
+          "code": {
+            "id": "GY0702",
+            "iso": null
+          }
+        },
+        {
+          "id": "GY0701",
+          "name": {
+            "local": "VII-1  Cuyuni",
+            "en": "VII-1  Cuyuni",
+            "slug": "vii-1-cuyuni-gy0701"
+          },
+          "code": {
+            "id": "GY0701",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GY02",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Pomeroon-Supenaam",
+    "en": "Pomeroon-Supenaam",
+    "slug": "pomeroon-supenaam-gy02"
+  },
+  "code": {
+    "id": "GY02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.308",
+    "lon": "-58.756"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/pomeroon-supenaam-gy02/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GY0601",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-1 East Berbice/W.Canje",
+    "en": "VI-1 East Berbice/W.Canje",
+    "slug": "vi-1-east-berbice-w-canje-gy0601"
+  },
+  "code": {
+    "id": "GY0601",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.046",
+    "lon": "-57.532"
+  },
+  "metadata": {},
+  "source": {}
+}

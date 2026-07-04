@@ -1,0 +1,31 @@
+# Guyana Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Per-Region Data Files
+
+- [Essequibo Islands-West Demerara](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/essequibo-islands-west-demerara-gy03.txt) — 4 sub-regions
+- [Upper Demerara-Berbice](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/upper-demerara-berbice-gy10.txt) — 2 sub-regions
+- [Potaro-Siparuni](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/potaro-siparuni-gy08.txt) — 2 sub-regions
+- [Pomeroon-Supenaam](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/pomeroon-supenaam-gy02.txt) — 2 sub-regions
+- [Barima-Waini](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/barima-waini-gy01.txt) — 2 sub-regions
+- [East Berbice-Corentyne](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/east-berbice-corentyne-gy06.txt) — 7 sub-regions
+- [Demerara-Mahaica](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/demerara-mahaica-gy04.txt) — 2 sub-regions
+- [Mahaica Berbice](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/mahaica-berbice-gy05.txt) — 2 sub-regions
+- [Upper Takutu-Upper Essequibo](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/upper-takutu-upper-essequibo-gy09.txt) — 2 sub-regions
+- [Cuyuni-Mazaruni](https://github.com/open-admin-data/guyana-administrative-divisions/blob/main/docs/llms-full/cuyuni-mazaruni-gy07.txt) — 2 sub-regions
+
+## Summary
+
+| Region | Sub-regions | 
+|---|---|
+| Essequibo Islands-West Demerara | 4 | 
+| Upper Demerara-Berbice | 2 | 
+| Potaro-Siparuni | 2 | 
+| Pomeroon-Supenaam | 2 | 
+| Barima-Waini | 2 | 
+| East Berbice-Corentyne | 7 | 
+| Demerara-Mahaica | 2 | 
+| Mahaica Berbice | 2 | 
+| Upper Takutu-Upper Essequibo | 2 | 
+| Cuyuni-Mazaruni | 2 | 

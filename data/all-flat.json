@@ -1,0 +1,335 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/gy/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/guyana-administrative-divisions",
+  "data": [
+    {
+      "id": "GY01",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      },
+      "code": {
+        "id": "GY01",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "7.665",
+        "lon": "-60.178"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/barima-waini-gy01/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY02",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      },
+      "code": {
+        "id": "GY02",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "7.308",
+        "lon": "-58.756"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/pomeroon-supenaam-gy02/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY03",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      },
+      "code": {
+        "id": "GY03",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "6.597",
+        "lon": "-58.464"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/essequibo-islands-west-demerara-gy03/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY04",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Demerara-Mahaica",
+        "en": "Demerara-Mahaica",
+        "slug": "demerara-mahaica-gy04"
+      },
+      "code": {
+        "id": "GY04",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "6.462",
+        "lon": "-58.088"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/demerara-mahaica-gy04/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY05",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Mahaica Berbice",
+        "en": "Mahaica Berbice",
+        "slug": "mahaica-berbice-gy05"
+      },
+      "code": {
+        "id": "GY05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "6.28",
+        "lon": "-57.846"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/mahaica-berbice-gy05/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY06",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      },
+      "code": {
+        "id": "GY06",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 7
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "3.47",
+        "lon": "-57.532"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/east-berbice-corentyne-gy06/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY07",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Cuyuni-Mazaruni",
+        "en": "Cuyuni-Mazaruni",
+        "slug": "cuyuni-mazaruni-gy07"
+      },
+      "code": {
+        "id": "GY07",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "6.308",
+        "lon": "-60.372"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/cuyuni-mazaruni-gy07/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY08",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Potaro-Siparuni",
+        "en": "Potaro-Siparuni",
+        "slug": "potaro-siparuni-gy08"
+      },
+      "code": {
+        "id": "GY08",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "4.749",
+        "lon": "-59.575"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/potaro-siparuni-gy08/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY09",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Upper Takutu-Upper Essequibo",
+        "en": "Upper Takutu-Upper Essequibo",
+        "slug": "upper-takutu-upper-essequibo-gy09"
+      },
+      "code": {
+        "id": "GY09",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "2.894",
+        "lon": "-59.452"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/upper-takutu-upper-essequibo-gy09/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    },
+    {
+      "id": "GY10",
+      "level": 1,
+      "level_name": {
+        "local": "Region",
+        "en": "Region"
+      },
+      "name": {
+        "local": "Upper Demerara-Berbice",
+        "en": "Upper Demerara-Berbice",
+        "slug": "upper-demerara-berbice-gy10"
+      },
+      "code": {
+        "id": "GY10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_region": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "5.534",
+        "lon": "-58.459"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gy/regions/upper-demerara-berbice-gy10/",
+        "api": "https://openadmindata.org/api/gy/"
+      }
+    }
+  ]
+}

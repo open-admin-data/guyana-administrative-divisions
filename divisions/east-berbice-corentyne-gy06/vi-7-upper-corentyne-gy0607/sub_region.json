@@ -1,0 +1,45 @@
+{
+  "id": "GY0607",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-7 Upper Corentyne",
+    "en": "VI-7 Upper Corentyne",
+    "slug": "vi-7-upper-corentyne-gy0607"
+  },
+  "code": {
+    "id": "GY0607",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.973",
+    "lon": "-57.636"
+  },
+  "metadata": {},
+  "source": {}
+}

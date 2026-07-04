@@ -1,0 +1,19 @@
+# Upper Takutu-Upper Essequibo — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY09
+> Coordinates: 2.894, -59.452
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### IX-1 Rupununi West
+
+Code: GY0901, Coordinates: 3.244, -59.334
+
+
+### IX-2 Rewa(Illiwa)/U.E
+
+Code: GY0902, Coordinates: 2.779, -58.756
+
+

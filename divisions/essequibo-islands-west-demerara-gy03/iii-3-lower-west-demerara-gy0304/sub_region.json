@@ -1,0 +1,45 @@
+{
+  "id": "GY0304",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "III-3 Lower West Demerara",
+    "en": "III-3 Lower West Demerara",
+    "slug": "iii-3-lower-west-demerara-gy0304"
+  },
+  "code": {
+    "id": "GY0304",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY03",
+    "level": 1,
+    "name": {
+      "local": "Essequibo Islands-West Demerara",
+      "en": "Essequibo Islands-West Demerara",
+      "slug": "essequibo-islands-west-demerara-gy03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY03",
+      "level": 1,
+      "name": {
+        "local": "Essequibo Islands-West Demerara",
+        "en": "Essequibo Islands-West Demerara",
+        "slug": "essequibo-islands-west-demerara-gy03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.49",
+    "lon": "-58.313"
+  },
+  "metadata": {},
+  "source": {}
+}

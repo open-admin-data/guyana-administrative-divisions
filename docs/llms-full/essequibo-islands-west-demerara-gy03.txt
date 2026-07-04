@@ -1,0 +1,29 @@
+# Essequibo Islands-West Demerara — Guyana Administrative Divisions
+
+> 4 sub-regions
+> Code: GY03
+> Coordinates: 6.597, -58.464
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### Essequibo I./L.B.E.River
+
+Code: GY0301, Coordinates: 6.841, -58.512
+
+
+### III-1 Essequibo Islands
+
+Code: GY0302, Coordinates: 6.722, -58.673
+
+
+### III-2 Bonasika/Boerasirie
+
+Code: GY0303, Coordinates: 6.643, -58.429
+
+
+### III-3 Lower West Demerara
+
+Code: GY0304, Coordinates: 6.49, -58.313
+
+

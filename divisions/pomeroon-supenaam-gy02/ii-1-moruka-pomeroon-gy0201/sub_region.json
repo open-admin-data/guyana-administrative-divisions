@@ -1,0 +1,45 @@
+{
+  "id": "GY0201",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "II-1 Moruka/Pomeroon",
+    "en": "II-1 Moruka/Pomeroon",
+    "slug": "ii-1-moruka-pomeroon-gy0201"
+  },
+  "code": {
+    "id": "GY0201",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY02",
+    "level": 1,
+    "name": {
+      "local": "Pomeroon-Supenaam",
+      "en": "Pomeroon-Supenaam",
+      "slug": "pomeroon-supenaam-gy02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY02",
+      "level": 1,
+      "name": {
+        "local": "Pomeroon-Supenaam",
+        "en": "Pomeroon-Supenaam",
+        "slug": "pomeroon-supenaam-gy02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.277",
+    "lon": "-58.901"
+  },
+  "metadata": {},
+  "source": {}
+}

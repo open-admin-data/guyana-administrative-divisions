@@ -1,0 +1,45 @@
+{
+  "id": "GY0603",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "VI-3 Black Bush Polder",
+    "en": "VI-3 Black Bush Polder",
+    "slug": "vi-3-black-bush-polder-gy0603"
+  },
+  "code": {
+    "id": "GY0603",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY06",
+    "level": 1,
+    "name": {
+      "local": "East Berbice-Corentyne",
+      "en": "East Berbice-Corentyne",
+      "slug": "east-berbice-corentyne-gy06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY06",
+      "level": 1,
+      "name": {
+        "local": "East Berbice-Corentyne",
+        "en": "East Berbice-Corentyne",
+        "slug": "east-berbice-corentyne-gy06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.042",
+    "lon": "-57.282"
+  },
+  "metadata": {},
+  "source": {}
+}

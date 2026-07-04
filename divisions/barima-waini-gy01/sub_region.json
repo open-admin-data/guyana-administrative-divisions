@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GY0101",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "I-1  Barima",
+      "en": "I-1  Barima",
+      "slug": "i-1-barima-gy0101"
+    },
+    "code": {
+      "id": "GY0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY01",
+      "level": 1,
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY01",
+        "level": 1,
+        "name": {
+          "local": "Barima-Waini",
+          "en": "Barima-Waini",
+          "slug": "barima-waini-gy01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.755",
+      "lon": "-60.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GY0102",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-region",
+      "en": "Sub-region"
+    },
+    "name": {
+      "local": "I-2  Waini",
+      "en": "I-2  Waini",
+      "slug": "i-2-waini-gy0102"
+    },
+    "code": {
+      "id": "GY0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "GY01",
+      "level": 1,
+      "name": {
+        "local": "Barima-Waini",
+        "en": "Barima-Waini",
+        "slug": "barima-waini-gy01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GY01",
+        "level": 1,
+        "name": {
+          "local": "Barima-Waini",
+          "en": "Barima-Waini",
+          "slug": "barima-waini-gy01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.546",
+      "lon": "-59.598"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

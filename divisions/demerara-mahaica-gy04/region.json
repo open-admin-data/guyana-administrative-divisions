@@ -1,0 +1,33 @@
+{
+  "id": "GY04",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Demerara-Mahaica",
+    "en": "Demerara-Mahaica",
+    "slug": "demerara-mahaica-gy04"
+  },
+  "code": {
+    "id": "GY04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.462",
+    "lon": "-58.088"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/demerara-mahaica-gy04/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

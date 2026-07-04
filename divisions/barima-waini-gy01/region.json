@@ -1,0 +1,33 @@
+{
+  "id": "GY01",
+  "level": 1,
+  "level_name": {
+    "local": "Region",
+    "en": "Region"
+  },
+  "name": {
+    "local": "Barima-Waini",
+    "en": "Barima-Waini",
+    "slug": "barima-waini-gy01"
+  },
+  "code": {
+    "id": "GY01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_region": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.665",
+    "lon": "-60.178"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gy/regions/barima-waini-gy01/",
+    "api": "https://openadmindata.org/api/gy/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GY0402",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-region",
+    "en": "Sub-region"
+  },
+  "name": {
+    "local": "IV-2 Buxton/Mahaica",
+    "en": "IV-2 Buxton/Mahaica",
+    "slug": "iv-2-buxton-mahaica-gy0402"
+  },
+  "code": {
+    "id": "GY0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "GY04",
+    "level": 1,
+    "name": {
+      "local": "Demerara-Mahaica",
+      "en": "Demerara-Mahaica",
+      "slug": "demerara-mahaica-gy04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GY04",
+      "level": 1,
+      "name": {
+        "local": "Demerara-Mahaica",
+        "en": "Demerara-Mahaica",
+        "slug": "demerara-mahaica-gy04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.489",
+    "lon": "-58.069"
+  },
+  "metadata": {},
+  "source": {}
+}

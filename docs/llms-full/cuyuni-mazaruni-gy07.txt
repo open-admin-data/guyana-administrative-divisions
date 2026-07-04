@@ -1,0 +1,19 @@
+# Cuyuni-Mazaruni — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY07
+> Coordinates: 6.308, -60.372
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### VII-1  Cuyuni
+
+Code: GY0701, Coordinates: 6.646, -60.019
+
+
+### VII-2 Mazaruni/L.B.E.Rive
+
+Code: GY0702, Coordinates: 5.997, -59.642
+
+

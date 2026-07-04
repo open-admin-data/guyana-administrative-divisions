@@ -1,0 +1,19 @@
+# Pomeroon-Supenaam — Guyana Administrative Divisions
+
+> 2 sub-regions
+> Code: GY02
+> Coordinates: 7.308, -58.756
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### II-1 Moruka/Pomeroon
+
+Code: GY0201, Coordinates: 7.277, -58.901
+
+
+### II-2 Somerset And Berks
+
+Code: GY0202, Coordinates: 7.048, -58.712
+
+

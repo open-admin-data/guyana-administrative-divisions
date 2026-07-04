@@ -1,0 +1,44 @@
+# East Berbice-Corentyne — Guyana Administrative Divisions
+
+> 7 sub-regions
+> Code: GY06
+> Coordinates: 3.47, -57.532
+> Last updated: 2026-07-04. License: CC-BY-4.0.
+
+## Sub-regions
+
+### VI-1 East Berbice/W.Canje
+
+Code: GY0601, Coordinates: 6.046, -57.532
+
+
+### VI-2  East Canje/E.C.Berb
+
+Code: GY0602, Coordinates: 6.198, -57.386
+
+
+### VI-3 Black Bush Polder
+
+Code: GY0603, Coordinates: 6.042, -57.282
+
+
+### VI-4 Lower Corentyne Rive
+
+Code: GY0604, Coordinates: 5.79, -57.328
+
+
+### VI-5 Left Bank Upper Canj
+
+Code: GY0605, Coordinates: 5.45, -57.563
+
+
+### VI-6 Upper Canje/Corentyn
+
+Code: GY0606, Coordinates: 5.09, -57.537
+
+
+### VI-7 Upper Corentyne
+
+Code: GY0607, Coordinates: 2.973, -57.636
+
+
