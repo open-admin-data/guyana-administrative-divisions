@@ -3,7 +3,7 @@
 > 2 sub-regions
 > Code: GY05
 > Coordinates: 6.28, -57.846
-> Last updated: 2026-07-04. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Sub-regions
 
