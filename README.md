@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/gy](https://openadmindata.org/gy/) |
 | API | [openadmindata.org/api/gy](https://openadmindata.org/api/gy/) |
+| Flag | [PNG](https://onlygames.me/flags-png/gy/) · [SVG](https://onlygames.me/flags-svg/gy/) · [PDF](https://onlygames.me/flags-pdf/gy/) |
 | National Anthem | [🎵 Listen & Download Guyana National Anthem MP3](https://onlygames.me/national-anthems/gy/) |
 
 ## Browse by Region
