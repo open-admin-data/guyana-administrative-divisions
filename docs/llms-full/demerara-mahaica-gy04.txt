@@ -3,7 +3,7 @@
 > 2 sub-regions
 > Code: GY04
 > Coordinates: 6.462, -58.088
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Sub-regions
 
